@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - Raka Dwi Susilo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="main-header">
+    <h1>Raka Dwi Susilo</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 class="section-title">Hubungi Saya</h2>
+      <p style="margin-bottom: 20px;">
+        Silakan kirim pesan melalui formulir di bawah ini untuk diskusi proyek atau kolaborasi.
+      </p>
+
+      <form id="contact-form" action="#" method="post">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+
+        <label for="topik">Topik Pesan</label>
+        <select id="topik" name="topik">
+          <option value="kolaborasi">Kolaborasi Proyek</option>
+          <option value="pertanyaan">Pertanyaan Umum</option>
+          <option value="lainnya">Lainnya</option>
+        </select>
+
+        <label for="pesan">Pesan</label>
+        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="main-footer">
+    <p>&copy; 2026 Raka Dwi Susilo (2500016024).</p>
+  </footer>
+</body>
+</html>
